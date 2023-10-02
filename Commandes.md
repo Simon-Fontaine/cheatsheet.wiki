@@ -1,6 +1,6 @@
 ## Légende
-{} = paramètre obligatoire
-() = paramètre optionnel
+* **{option}** = paramètre obligatoire
+* **(option)** = paramètre optionnel
 
 ## Répertoire
 ### `pwd`
