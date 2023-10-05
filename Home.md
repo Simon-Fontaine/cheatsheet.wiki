@@ -4,13 +4,12 @@ Ce Wiki a été créé dans le cadre du cours **`administration systèmes et ré
 
 ## Structure du wiki
 
-- **`/Accueil`** : Page d'accueil du Wiki.
-- **`/Commandes`** : Répertoire des commandes Linux.
+- **[/Home](https://github.com/Simon-Fontaine/cheatsheet/wiki/Home)** : Page d'accueil du Wiki.
+- **[/Commandes](https://github.com/Simon-Fontaine/cheatsheet/wiki/Commandes)** : Répertoire des commandes Linux.
   - **`/Commandes/Systeme`** : Commandes de gestion du système.
   - **`/Commandes/Reseau`** : Commandes pour le réseau.
   - **`/Commandes/Fichiers`** : Commandes pour les fichiers et répertoires.
 - **`/Outils`** : Informations sur les outils Linux supplémentaires.
-- **`/Aide`** : Ressources d'aide supplémentaires.
 
 ## Comment utiliser ce Wiki
 
