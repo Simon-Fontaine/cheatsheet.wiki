@@ -15,10 +15,10 @@
 - `rmdir <nom_dossier>` : Supprimer un dossier vide.
 
 ## Réseau
-- `ping <adresse_ip_ou_nom_de_domaine>` : Tester la connectivité réseau avec une adresse IP ou un nom de domaine.
-- `ifconfig` : Afficher la configuration réseau des interfaces réseau.
-- `netstat [options]` : Afficher les connexions réseau, les tables de routage, les statistiques d'interface, les masques de sous-réseau, etc.
-- `traceroute <adresse_ip_ou_nom_de_domaine>` : Afficher le chemin pris par les paquets vers une destination réseau.
+- `ping <adresse_ip_ou_nom>` : Tester la connectivité.
+- `ifconfig` : Configuration des interfaces.
+- `netstat [options]` : Infos sur les connexions réseau.
+- `traceroute <adresse_ip_ou_nom>` : Trajet des paquets.
 
 ## Fichiers
 - `touch <nom_fichier>` : Créer un nouveau fichier.
