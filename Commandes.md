@@ -8,7 +8,7 @@
 
 ## Commandes de base
 
-### Navigation dans le système de fichiers
+### Systeme
 - `pwd` : Afficher le répertoire de travail actuel.
 - `cd <nom_dossier>` : Changer de répertoire.
 - `ls [options]` : Lister les fichiers et dossiers dans le répertoire actuel.
@@ -16,7 +16,7 @@
 - `rm <nom_fichier>` : Supprimer un fichier.
 - `rmdir <nom_dossier>` : Supprimer un dossier vide.
 
-### Gestion des fichiers
+### Fichiers
 
 - `touch <nom_fichier>` : Créer un nouveau fichier.
 - `cp <source> <destination>` : Copier un fichier ou un dossier.
@@ -25,7 +25,7 @@
 - `grep [options] <mot_clef> <nom_fichier>` : Rechercher un mot clé dans un fichier.
 - `chmod [options] <permissions> <nom_fichier>` : Modifier les permissions d'un fichier.
 
-### Gestion des processus
+### Processus
 
 - `ps [options]` : Afficher les processus en cours d'exécution.
 - `kill <pid>` : Terminer un processus en utilisant son ID de processus.
