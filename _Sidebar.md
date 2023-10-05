@@ -6,5 +6,3 @@
   - [Réseau](Commandes/Reseau.md)
   - [Fichiers](Commandes/Fichiers.md)
 - [Outils](Outils/README.md)
-- [Aide](Aide.md)
-- [À Propos](APropos.md)
