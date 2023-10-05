@@ -14,5 +14,5 @@ Ce Wiki a été créé dans le cadre du cours **`administration systèmes et ré
 
 ## Comment utiliser ce Wiki
 
-- Naviguez dans les sections via les liens.
+- Naviguez dans les sections via la sidebar.
 - Utilisez la fonction de recherche pour trouver des commandes spécifiques.
