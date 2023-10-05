@@ -14,8 +14,13 @@
 - `rm <nom_fichier>` : Supprimer un fichier.
 - `rmdir <nom_dossier>` : Supprimer un dossier vide.
 
-## Fichiers
+## Réseau
+- `ping <adresse_ip_ou_nom_de_domaine>` : Tester la connectivité réseau avec une adresse IP ou un nom de domaine.
+- `ifconfig` : Afficher la configuration réseau des interfaces réseau.
+- `netstat [options]` : Afficher les connexions réseau, les tables de routage, les statistiques d'interface, les masques de sous-réseau, etc.
+- `traceroute <adresse_ip_ou_nom_de_domaine>` : Afficher le chemin pris par les paquets vers une destination réseau.
 
+## Fichiers
 - `touch <nom_fichier>` : Créer un nouveau fichier.
 - `cp <source> <destination>` : Copier un fichier ou un dossier.
 - `mv <source> <destination>` : Déplacer un fichier ou un dossier.
@@ -24,6 +29,5 @@
 - `chmod [options] <permissions> <nom_fichier>` : Modifier les permissions d'un fichier.
 
 ## Processus
-
 - `ps [options]` : Afficher les processus en cours d'exécution.
 - `kill <pid>` : Terminer un processus en utilisant son ID de processus.
