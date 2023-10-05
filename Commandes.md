@@ -24,7 +24,7 @@
 ## Distance
 - `ssh utilisateur@adresse_ip` : Se connecte à distance à une machine.
 - `scp fichier.txt utilisateur@adresse_ip` : Copie des fichiers de manière sécurisée vers une autre machine.
-- `sftp utilisateur@adresse_ip_de_votre_voisin` : Transfert de fichiers interactif de manière sécurisée.
+- `sftp utilisateur@adresse_ip` : Transfert de fichiers interactif de manière sécurisée.
 
 ## Fichiers
 - `touch <nom_fichier>` : Créer un nouveau fichier.
