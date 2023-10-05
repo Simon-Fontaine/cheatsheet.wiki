@@ -9,6 +9,7 @@ Ce Wiki a été créé dans le cadre du cours **`administration systèmes et ré
   - **[/Systeme](https://github.com/Simon-Fontaine/cheatsheet/wiki/Commandes#systeme)** : Commandes de gestion du système.
   - **[/Reseau](https://github.com/Simon-Fontaine/cheatsheet/wiki/Commandes#reseau)** : Commandes pour le réseau.
   - **[/Fichiers](https://github.com/Simon-Fontaine/cheatsheet/wiki/Commandes#fichier)** : Commandes pour les fichiers et répertoires.
+  - **[/Processus](https://github.com/Simon-Fontaine/cheatsheet/wiki/Commandes#processus)** : Commandes de gestion des processus.
 - **[/Outils](https://github.com/Simon-Fontaine/cheatsheet/wiki/Outils)** : Informations sur les outils Linux supplémentaires.
 
 ## Comment utiliser ce Wiki
