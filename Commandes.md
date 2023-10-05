@@ -4,7 +4,7 @@
 - Indiquées entre `<` et `>`. Par exemple : `<nom_dossier>`
 
 ### Options non obligatoires
-- Indiquées  entre `[` et `]`. Par exemple : `[options]`
+- Indiquées entre `[` et `]`. Par exemple : `[options]`
 
 ## Commandes de base
 
