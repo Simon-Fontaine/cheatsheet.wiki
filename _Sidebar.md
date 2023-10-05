@@ -1,6 +1,6 @@
 # Sidebar
 
-- [Accueil](https://github.com/Simon-Fontaine/cheatsheet/wiki)
+- [Home](https://github.com/Simon-Fontaine/cheatsheet/wiki)
 - [Commandes](https://github.com/Simon-Fontaine/cheatsheet/wiki/Commandes)
   - [Système](https://github.com/Simon-Fontaine/cheatsheet/wiki/Commandes#systeme)
   - [Réseau](https://github.com/Simon-Fontaine/cheatsheet/wiki/Commandes#systeme)
