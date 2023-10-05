@@ -16,9 +16,15 @@
 
 ## Réseau
 - `ping <adresse_ip_ou_nom>` : Tester la connectivité.
+- `route` : Affiche et configure la table de routage.
 - `ifconfig` : Configuration des interfaces.
 - `netstat [options]` : Infos sur les connexions réseau.
 - `traceroute <adresse_ip_ou_nom>` : Trajet des paquets.
+
+## Distance
+- `ssh utilisateur@adresse_ip` : Se connecte à distance à une machine.
+- `scp fichier.txt utilisateur@adresse_ip` : Copie des fichiers de manière sécurisée vers une autre machine.
+- `sftp utilisateur@adresse_ip_de_votre_voisin` : Transfert de fichiers interactif de manière sécurisée.
 
 ## Fichiers
 - `touch <nom_fichier>` : Créer un nouveau fichier.
