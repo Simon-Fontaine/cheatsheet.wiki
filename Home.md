@@ -11,7 +11,8 @@ Ce Wiki a été créé dans le cadre du cours **`administration systèmes et ré
   - **[/Distance](https://github.com/Simon-Fontaine/cheatsheet/wiki/Commandes#distance)** : Opérations à distance.
   - **[/Fichiers](https://github.com/Simon-Fontaine/cheatsheet/wiki/Commandes#fichier)** : Commandes pour les fichiers et répertoires.
   - **[/Processus](https://github.com/Simon-Fontaine/cheatsheet/wiki/Commandes#processus)** : Commandes de gestion des processus.
-- **[/Outils](https://github.com/Simon-Fontaine/cheatsheet/wiki/Outils)** : Informations sur les outils Linux supplémentaires.
+- **[/Outils](https://github.com/Simon-Fontaine/cheatsheet/wiki/Outils)** : Informations sur des outils supplémentaires.
+  - **[/Wireshark](https://github.com/Simon-Fontaine/cheatsheet/wiki/Outils#wireshark)** : Outil de capture et d'analyse de paquets.
 
 ## Comment utiliser ce Wiki
 
