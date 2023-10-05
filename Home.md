@@ -2,7 +2,7 @@
 
 Ce Wiki a été créé dans le cadre du cours **`administration systèmes et réseaux I (Théorie + Pratique)`**.
 
-## Structure du wiki
+## Structure du Wiki
 
 - **[/Home](https://github.com/Simon-Fontaine/cheatsheet/wiki/Home)** : Page d'accueil du Wiki.
 - **[/Commandes](https://github.com/Simon-Fontaine/cheatsheet/wiki/Commandes)** : Répertoire des commandes Linux.
